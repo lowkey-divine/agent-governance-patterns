@@ -8,6 +8,8 @@ Every competitor in AI agent governance answers one question: *what should the a
 
 We answer a different question: **what should the agent be empowered to refuse?**
 
+For the reference map of the field as of June 2026 - what exists, what doesn't, what scores zero across every major framework - see the companion essay: **[Governance Field 2026](essays/governance-field-2026.md)** ([canonical](https://evoked.dev/writing/governance-field-2026/)).
+
 ---
 
 ## The Five Properties
@@ -101,6 +103,7 @@ These patterns implement three refusal categories: **scope** (outside my experti
 
 ## Related
 
+- [Governance Field 2026](essays/governance-field-2026.md) - Companion essay: reference map of the agent governance field, scoring five frameworks against the Ostrom 8 and Five Obligations rubrics ([canonical at evoked.dev](https://evoked.dev/writing/governance-field-2026/))
 - [Evoke Engine](https://github.com/lowkey-divine/evoke-engine) - Production system with 142 governed agents
 - [Agent Governance Starter Kit](https://github.com/lowkey-divine/agent-governance-starter-kit) - Free templates and case study
 - [Relational Fidelity Spec](https://evoked.dev/specs/relational-fidelity-measurement/) - How to measure whether your agent is still itself
